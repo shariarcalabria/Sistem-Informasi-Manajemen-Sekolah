@@ -46,12 +46,12 @@ function isActive(string ...$pages): string
                         Guru
                     </a>
                     <hr class="mb-0">
-                    <a class="nav-link <?= isActive('matapelajaran.php', 'tambah_mapel.php', 'edit_mapel.php') ?>" href="<?= $main_url ?>pelajaran/pelajaran.php">
+                    <a class="nav-link <?= isActive('pelajaran.php', 'edit_mapel.php') ?>" href="<?= $main_url ?>pelajaran/pelajaran.php">
                         <div class="sb-nav-link-icon"><i class="fa-solid fa-book"></i></div>
                         Mata Pelajaran
                     </a>
                     <hr class="mb-0">
-                    <a class="nav-link <?= isActive('ujian.php', 'nilai_ujian.php', 'edit_ujian.php') ?>" href="<?= $main_url ?>ujian/ujian.php">
+                    <a class="nav-link <?= isActive('ujian.php', 'nilai_ujian.php', 'ajax-mapel.php') ?>" href="<?= $main_url ?>ujian/ujian.php">
                         <div class="sb-nav-link-icon"><i class="fa-solid fa-user-graduate"></i></div>
                         Ujian
                     </a>
